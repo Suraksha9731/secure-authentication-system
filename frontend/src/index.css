@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.message {
+  text-align: center;
+  margin-top: 20px;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #6b7280;
+}
+
+.switchButton {
+  width: auto;
+  background: none;
+  color: #2563eb;
+  padding: 0;
+  margin-left: 5px;
+}
+
+.switchButton:hover {
+  background: none;
+  text-decoration: underline;
+}
+
+.profile {
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.profile h2 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.profile p {
+  margin: 8px 0;
+  color: #4b5563;
+}
+
+.logout {
+  background: #dc2626;
+}
+
+.logout:hover {
+  background: #b91c1c;
+}
+
+/* =========================
+   PASSWORD FIELD
+   ========================= */
+
+.passwordContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordContainer input {
+  padding-right: 75px;
+}
+
+.showPasswordButton {
+  position: absolute;
+  right: 5px;
+  width: auto;
+  margin: 0;
+  padding: 8px 10px;
+  background: transparent;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.showPasswordButton:hover {
+  background: transparent;
+}
+
+/* =========================
+   PASSWORD REQUIREMENTS
+   ========================= */
+
+.passwordRules {
+  background: #f3f4f6;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: -5px;
+  margin-bottom: 5px;
+}
+
+.passwordRules p {
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.passwordRules p:first-child {
+  font-weight: bold;
+  color: #374151;
+  margin-bottom: 7px;
+}
+
+.passwordRules .valid {
+  color: green;
+}
+
+.passwordRules .invalid {
+  color: #dc2626;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media (max-width: 500px) {
+  .card {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}
